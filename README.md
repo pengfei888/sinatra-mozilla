@@ -1,4 +1,4 @@
-# Sinatra based WebDAV implementation
+# Sinatra based  implementation
 
 For an example application using OmniAuth and the FileBackend see
 [dullahan](https://github.com/fork/farmfacts/tree/master/dullahan).
