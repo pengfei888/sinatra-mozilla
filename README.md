@@ -1,4 +1,4 @@
-# Sinatra based WebDAV implementation
+# Sinatra based Moziila implementation
 
 For an example application using OmniAuth and the FileBackend see
 [dullahan](https://github.com/fork/farmfacts/tree/master/dullahan).
@@ -6,9 +6,7 @@ For an example application using OmniAuth and the FileBackend see
 
 ## Setup
 
-    $ git clone git@github.com:fork/sinatra-webdav.git
-    $ cd sinatra-webdav
-    $ bundle install
+
 
 We use NGINX and Phusion Passenger for deployment but you are free to choose
 any other Rack compatible webserver.
